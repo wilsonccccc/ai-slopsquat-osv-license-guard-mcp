@@ -1,5 +1,9 @@
 # AI Slopsquatting, Phantom Package, OSV CVE & License Guard (`flyinghippo/ai-slopsquat-osv-license-guard-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp).
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for Claude Code, Cursor, Windsurf, and DevSecOps CI/CD pipelines. Blocks AI-hallucinated phantom packages (`404` / `ETARGET`), newly-registered slopsquatting poisoning lures, known `OSV.dev` CVEs, and commercial copyleft license contamination (`GPL-3.0`, `AGPL-3.0`, `SSPL-1.0`) using zero source-code uploads.
 
 - **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/ai-slopsquat-osv-license-guard-mcp](https://apify.com/flyinghippo/ai-slopsquat-osv-license-guard-mcp)
