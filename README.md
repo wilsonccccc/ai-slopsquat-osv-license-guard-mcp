@@ -2,6 +2,10 @@
 
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for Claude Code, Cursor, Windsurf, and DevSecOps CI/CD pipelines. Blocks AI-hallucinated phantom packages (`404` / `ETARGET`), newly-registered slopsquatting poisoning lures, known `OSV.dev` CVEs, and commercial copyleft license contamination (`GPL-3.0`, `AGPL-3.0`, `SSPL-1.0`) using zero source-code uploads.
 
+- **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/ai-slopsquat-osv-license-guard-mcp](https://apify.com/flyinghippo/ai-slopsquat-osv-license-guard-mcp)
+- **Free Browser & Developer Hub**: [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Offline Pro Kits (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
 ```json
