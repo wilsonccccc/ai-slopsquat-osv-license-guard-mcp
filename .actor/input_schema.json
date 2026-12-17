@@ -1,0 +1,52 @@
+{
+  "title": "AI Slopsquatting, OSV CVE & License Guard Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Run full-guard-audit (registry + OSV + license) or an individual PPE check.",
+      "enum": ["full-guard-audit", "registry-existence-age-batch", "osv-cve-query", "license-contamination-audit"],
+      "default": "full-guard-audit"
+    },
+    "ecosystem": {
+      "title": "Package Ecosystem",
+      "type": "string",
+      "editor": "select",
+      "description": "Default package ecosystem when not specified per package.",
+      "enum": ["npm", "pypi", "mixed"],
+      "default": "npm"
+    },
+    "packages": {
+      "title": "Packages to Audit (Optional if rawManifestText provided)",
+      "type": "array",
+      "editor": "json",
+      "description": "List of { name, version, ecosystem? } objects (max 50 per batch).",
+      "default": [{ "name": "@modelcontextprotocol/server-filesystem", "version": "2026.8.31" }]
+    },
+    "rawManifestText": {
+      "title": "Raw package.json or requirements.txt Text (Optional)",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste package.json or requirements.txt dependency lines directly; zero proprietary source code needed."
+    },
+    "blockCopyleftLicenses": {
+      "title": "Blocked Copyleft SPDX Licenses",
+      "type": "array",
+      "editor": "json",
+      "description": "License identifiers or prefixes that trigger BLOCK findings.",
+      "default": ["GPL-3.0", "AGPL-3.0", "SSPL-1.0"]
+    },
+    "minPackageAgeDays": {
+      "title": "Minimum Package Age (Days) Against Newly-Created Slopsquatting",
+      "type": "integer",
+      "editor": "number",
+      "description": "Packages created newer than this threshold trigger a slopsquatting age risk alert.",
+      "minimum": 0,
+      "maximum": 3650,
+      "default": 14
+    }
+  }
+}

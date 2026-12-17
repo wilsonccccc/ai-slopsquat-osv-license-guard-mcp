@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Slopsquatting & Dependency Guard Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

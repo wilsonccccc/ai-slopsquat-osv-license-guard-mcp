@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-slopsquat-osv-license-guard-mcp",
+  "title": "AI Slopsquatting, Phantom Package, OSV CVE & License Guard (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready B2B security guard for Claude Code, Cursor, and CI pipelines: verifies npm/PyPI package existence and age against AI slopsquatting/ETARGET hallucinations, queries OSV.dev CVEs, and blocks copyleft GPL/AGPL license contamination.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "AI Slopsquatting, OSV & License Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "totalChecked", "phantomOrMissingCount", "newlyRegisteredSuspiciousCount", "osvHighCriticalCount", "copyleftBlockedCount", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

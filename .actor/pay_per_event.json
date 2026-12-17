@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "registry-existence-age-batch": {
+      "eventTitle": "Registry Phantom & Slopsquatting Age Batch Check",
+      "eventDescription": "Checks up to 50 npm/PyPI packages against official registries for missing packages/versions (ETARGET) and newly created slopsquatting risks.",
+      "eventPriceUsd": 0.004
+    },
+    "osv-cve-query": {
+      "eventTitle": "OSV.dev Batch CVE Vulnerability Query",
+      "eventDescription": "Queries api.osv.dev/v1/querybatch for known security advisories and CVEs across resolved packages.",
+      "eventPriceUsd": 0.004
+    },
+    "license-contamination-audit": {
+      "eventTitle": "SPDX Copyleft License Contamination Audit",
+      "eventDescription": "Audits package SPDX licenses against blocked commercial-contamination licenses (GPL, AGPL, SSPL).",
+      "eventPriceUsd": 0.003
+    }
+  }
+}
