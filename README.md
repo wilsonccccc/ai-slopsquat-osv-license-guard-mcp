@@ -1,5 +1,7 @@
 # AI Slopsquatting, Phantom Package, OSV CVE & License Guard (`flyinghippo/ai-slopsquat-osv-license-guard-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-ai-slopsquat-osv-license-guard-mcp-76012654/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-ai-slopsquat-osv-license-guard-mcp-76012654)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp).
